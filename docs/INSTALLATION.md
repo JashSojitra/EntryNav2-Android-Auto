@@ -143,7 +143,10 @@ then draws them larger.
 The *Android Auto sound (experimental)* box, off by default, has the car play the phone's music and guidance itself, as
 it plays CarPlay's, instead of over Bluetooth. The sound then travels uncompressed over the same Wi-Fi as the picture
 (about 1.5 Mbit/s): leave it unticked if the wireless picture already lags. It also works in cars without BMW's CarPlay,
-units without Wi-Fi included. More in [maintenance](MAINTENANCE.md#android-auto-sound-experimental).
+units without Wi-Fi included. The track is changed as with the car's own players: where the steering wheel's small
+wheel, or a MINI's track buttons, opens the previous, current and next tracks on the cluster or the head-up display,
+choose one, then press the wheel, or OK in a MINI. More in
+[maintenance](MAINTENANCE.md#android-auto-sound-experimental).
 
 ## Updating
 
