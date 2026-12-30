@@ -13,6 +13,25 @@ QEMU with the car's libraries).
 
 ## [Unreleased]
 
+## [1.2.0-rc.12] - 2026-12-30 · PC
+
+Release candidate: 1.2.0-rc.11 with the steering wheel's thumbwheel, and a MINI's track buttons, given back to iDrive.
+It replaces 1.2.0-rc.11, where a press of that wheel would pause the phone's music and change the track at once. Tested
+on PC only. 1.2.0-alpha.4 is the test build of [#381](https://github.com/Jiraiya43/EntryNav2-Android-Auto/pull/381) with
+this fix, published from a side branch and not part of this version. Installs from a USB stick on a car that runs
+0.13.0-rc.10 or later.
+
+### Fixed
+
+- With *Android Auto sound*, the steering wheel's thumbwheel and a MINI's track buttons work as with the car's own
+  players again: iDrive opens the previous, current and next tracks on the cluster or the head-up display, and a press
+  confirms. Since 1.2.0-rc.7 the service changed the track at each turn as well, before the driver had chosen, and in
+  1.2.0-rc.11 a press would also pause the music; both are taken back, the pause contributed by oguzkarcan included.
+  Shown by rahsaanrees-star's logs of an X2 F39
+  ([#391](https://github.com/Jiraiya43/EntryNav2-Android-Auto/issues/391)), where iDrive's selection already worked in
+  1.1.0, as it does in the reference G20. The installation guide says how to use it. Tested on PC only
+  ([#514](https://github.com/Jiraiya43/EntryNav2-Android-Auto/pull/514)).
+
 ## [1.2.0-rc.11] - 2026-12-29 · PC
 
 Release candidate. For a driver, with *Android Auto sound*: the phone's music pauses while the car is muted and plays on
@@ -1499,7 +1518,8 @@ First public release. Tried in a 2019 BMW G20, iDrive software `202111011321`.
   been followed in a car.
 - See the [known limitations](ROADMAP.md#known-limits).
 
-[Unreleased]: https://github.com/Jiraiya43/EntryNav2-Android-Auto/compare/v1.2.0-rc.11...HEAD
+[Unreleased]: https://github.com/Jiraiya43/EntryNav2-Android-Auto/compare/v1.2.0-rc.12...HEAD
+[1.2.0-rc.12]: https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.12
 [1.2.0-rc.11]: https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.11
 [1.2.0-rc.10]: https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.10
 [1.2.0-rc.9]: https://github.com/Jiraiya43/EntryNav2-Android-Auto/releases/tag/v1.2.0-rc.9
